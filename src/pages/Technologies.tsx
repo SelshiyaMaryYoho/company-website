@@ -1,9 +1,13 @@
-import React from 'react'
+import TechnologyHero from "../components/technologies/TechnologyHero";
+import TechnologyStack from "../components/technologies/TechnologyStack";
 
 const Technologies = () => {
   return (
-    <div>Technologies</div>
-  )
-}
+    <main>
+      <TechnologyHero />
+      <TechnologyStack />
+    </main>
+  );
+};
 
-export default Technologies
+export default Technologies;
