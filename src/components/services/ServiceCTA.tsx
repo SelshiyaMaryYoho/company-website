@@ -7,28 +7,11 @@ const ServiceCTA = () => {
 
       <div className="mx-auto max-w-7xl px-6">
 
-        <div className="
-          rounded-3xl
-          bg-white/10
-          p-8
-          text-center
-          backdrop-blur-md
-          md:p-14
-        ">
+        <div className=" rounded-3xl bg-white/10 p-8 text-center backdrop-blur-md  md:p-14 ">
 
 
 
-          <div className="
-            mx-auto
-            flex
-            h-16
-            w-16
-            items-center
-            justify-center
-            rounded-full
-            bg-white
-            text-blue-600
-          ">
+          <div className=" mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white text-blue-600 ">
 
             <MessageSquare size={32} />
 
@@ -38,13 +21,7 @@ const ServiceCTA = () => {
 
 
 
-          <h2 className="
-            mt-6
-            text-3xl
-            font-bold
-            text-white
-            md:text-5xl
-          ">
+          <h2 className=" mt-6 text-3xl font-bold text-white md:text-5xl ">
 
             Ready To Build Your Next Project?
 
@@ -54,14 +31,7 @@ const ServiceCTA = () => {
 
 
 
-          <p className="
-            mx-auto
-            mt-5
-            max-w-2xl
-            text-lg
-            leading-8
-            text-blue-100
-          ">
+          <p className="  mx-auto mt-5 max-w-2xl text-lg leading-8 text-blue-100">
 
             Let's transform your ideas into powerful
             digital solutions with our expert software
@@ -73,33 +43,10 @@ const ServiceCTA = () => {
 
 
 
-          <div className="
-            mt-8
-            flex
-            flex-col
-            justify-center
-            gap-4
-            sm:flex-row
-          ">
+          <div className="  mt-8  flex  flex-col justify-center gap-4 sm:flex-row ">
 
 
-            <Link
-              to="/contact"
-              className="
-                flex
-                items-center
-                justify-center
-                gap-2
-                rounded-lg
-                bg-white
-                px-8
-                py-3
-                font-semibold
-                text-blue-600
-                transition
-                hover:bg-gray-100
-              "
-            >
+            <Link to="/contact" className=" flex  items-center  justify-center gap-2 rounded-lg bg-white px-8 py-3 font-semibold text-blue-600 transition hover:bg-gray-100 " >
 
               Contact Us
 
@@ -110,22 +57,7 @@ const ServiceCTA = () => {
 
 
 
-            <Link
-              to="/projects"
-              className="
-                rounded-lg
-                border
-                border-white
-                px-8
-                py-3
-                font-semibold
-                text-white
-                transition
-                hover:bg-white
-                hover:text-blue-600
-                text-center
-              "
-            >
+            <Link to="/projects" className=" rounded-lg border border-white px-8 py-3 font-semibold text-white transition hover:bg-white hover:text-blue-600 text-center " >
 
               View Projects
 

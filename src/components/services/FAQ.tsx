@@ -83,27 +83,15 @@ const FAQ = () => {
           {
             questions.map((item,index)=>(
               
-              <div
-                key={item.question}
-                className="rounded-2xl bg-white shadow-sm"
-              >
+              <div key={item.question} className="rounded-2xl bg-white shadow-sm" >
 
 
-                <button
-                  onClick={() =>
+                <button onClick={() =>
                     setActiveIndex(
                       activeIndex === index ? null : index
                     )
                   }
-                  className="
-                    flex
-                    w-full
-                    items-center
-                    justify-between
-                    p-6
-                    text-left
-                  "
-                >
+                  className=" flex w-full items-center justify-between p-6 text-left "  >
 
                   <h3 className="font-semibold text-gray-900">
                     {item.question}
@@ -113,15 +101,9 @@ const FAQ = () => {
                   {
                     activeIndex === index
                     ?
-                    <Minus
-                      className="text-blue-600"
-                      size={22}
-                    />
+                    <Minus className="text-blue-600" size={22} />
                     :
-                    <Plus
-                      className="text-blue-600"
-                      size={22}
-                    />
+                    <Plus className="text-blue-600" size={22} />
                   }
 
 
@@ -134,13 +116,7 @@ const FAQ = () => {
                 {
                   activeIndex === index && (
 
-                    <div className="
-                      border-t
-                      px-6
-                      py-5
-                      text-gray-600
-                      leading-7
-                    ">
+                    <div className="  border-t px-6 py-5 text-gray-600 leading-7 ">
 
                       {item.answer}
 

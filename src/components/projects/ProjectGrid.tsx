@@ -78,43 +78,16 @@ const ProjectGrid = () => {
 
 
 
-        <div className="
-          grid
-          gap-8
-          md:grid-cols-2
-          lg:grid-cols-3
-        ">
+        <div className=" grid gap-8 md:grid-cols-2 lg:grid-cols-3 ">
 
 
           {
             projects.map((project)=>(
 
-              <div
-                key={project.title}
-                className="
-                  overflow-hidden
-                  rounded-3xl
-                  border
-                  bg-white
-                  transition
-                  hover:-translate-y-2
-                  hover:shadow-xl
-                "
-              >
+              <div key={project.title} className=" overflow-hidden rounded-3xl border bg-white transition hover:-translate-y-2 hover:shadow-xl  " >
 
 
-                <div className="
-                  flex
-                  h-48
-                  items-center
-                  justify-center
-                  bg-linear-to-br
-                  from-blue-600
-                  to-purple-600
-                  text-5xl
-                  font-bold
-                  text-white
-                ">
+                <div className=" flex h-48 items-center justify-center bg-linear-to-br from-blue-600 to-purple-600 text-5xl font-bold text-white ">
 
                   {project.title.charAt(0)}
 
@@ -125,36 +98,21 @@ const ProjectGrid = () => {
                 <div className="p-6">
 
 
-                  <span className="
-                    rounded-full
-                    bg-blue-100
-                    px-3
-                    py-1
-                    text-xs
-                    text-blue-600
-                  ">
+                  <span className="  rounded-full bg-blue-100  px-3  py-1  text-xs text-blue-600 ">
 
                     {project.category}
 
                   </span>
 
 
-                  <h3 className="
-                    mt-4
-                    text-xl
-                    font-bold
-                    text-gray-900
-                  ">
+                  <h3 className="  mt-4 text-xl  font-bold text-gray-900 ">
 
                     {project.title}
 
                   </h3>
 
 
-                  <p className="
-                    mt-3
-                    text-gray-600
-                  ">
+                  <p className="  mt-3 text-gray-600 ">
 
                     {project.description}
 
@@ -162,26 +120,12 @@ const ProjectGrid = () => {
 
 
 
-                  <div className="
-                    mt-5
-                    flex
-                    flex-wrap
-                    gap-2
-                  ">
+                  <div className=" mt-5 flex flex-wrap gap-2 ">
 
                     {
                       project.technologies.map((tech)=>(
 
-                        <span
-                          key={tech}
-                          className="
-                            rounded-full
-                            bg-gray-100
-                            px-3
-                            py-1
-                            text-xs
-                          "
-                        >
+                        <span key={tech} className=" rounded-full bg-gray-100 px-3 py-1 text-xs " >
 
                           {tech}
 
@@ -194,14 +138,7 @@ const ProjectGrid = () => {
 
 
 
-                  <button className="
-                    mt-6
-                    flex
-                    items-center
-                    gap-2
-                    text-blue-600
-                    font-semibold
-                  ">
+                  <button className=" mt-6 flex items-center gap-2 text-blue-600 font-semibold ">
 
                     View Details
 

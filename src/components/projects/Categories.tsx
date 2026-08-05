@@ -53,11 +53,7 @@ const Categories = () => {
 
         <div className="text-center mb-12">
 
-          <h2 className="
-            text-3xl
-            font-bold
-            text-gray-900
-          ">
+          <h2 className=" text-3xl font-bold text-gray-900  ">
 
             Project Categories
 
@@ -67,62 +63,29 @@ const Categories = () => {
 
 
 
-        <div className="
-          grid
-          gap-6
-          sm:grid-cols-2
-          lg:grid-cols-5
-        ">
+        <div className=" grid gap-6 sm:grid-cols-2 lg:grid-cols-5 ">
 
 
           {
             categories.map((item)=>(
 
-              <div
-                key={item.title}
-                className="
-                  rounded-2xl
-                  bg-white
-                  p-6
-                  text-center
-                  shadow-sm
-                  hover:shadow-lg
-                  transition
-                "
-              >
+              <div key={item.title}  className=" rounded-2xl bg-white p-6 text-center shadow-sm hover:shadow-lg transition ">
 
-                <div className="
-                  mx-auto
-                  flex
-                  h-14
-                  w-14
-                  items-center
-                  justify-center
-                  rounded-full
-                  bg-blue-100
-                  text-blue-600
-                ">
+                <div className=" mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-600 ">
 
                   {item.icon}
 
                 </div>
 
 
-                <h3 className="
-                  mt-4
-                  font-semibold
-                ">
+                <h3 className=" mt-4 font-semibold ">
 
                   {item.title}
 
                 </h3>
 
 
-                <p className="
-                  mt-2
-                  text-sm
-                  text-gray-500
-                ">
+                <p className=" mt-2 text-sm text-gray-500 ">
 
                   {item.count}
 

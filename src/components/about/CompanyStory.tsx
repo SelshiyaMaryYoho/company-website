@@ -72,15 +72,9 @@ const CompanyStory = () => {
 
               {features.map((feature) => (
 
-                <div
-                  key={feature}
-                  className="flex items-center gap-3"
-                >
+                <div key={feature} className="flex items-center gap-3" >
 
-                  <CheckCircle
-                    className="text-blue-600"
-                    size={22}
-                  />
+                  <CheckCircle className="text-blue-600" size={22} />
 
                   <span className="text-gray-700">
                     {feature}
@@ -99,9 +93,7 @@ const CompanyStory = () => {
 
             {stats.map((item) => (
 
-              <div
-                key={item.title}
-                className="rounded-2xl border border-gray-100 bg-gray-50 p-6 text-center transition hover:-translate-y-1 hover:shadow-lg"
+              <div key={item.title}  className="rounded-2xl border border-gray-100 bg-gray-50 p-6 text-center transition hover:-translate-y-1 hover:shadow-lg"
               >
 
                 <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-600">
