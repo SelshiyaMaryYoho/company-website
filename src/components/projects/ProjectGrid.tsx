@@ -1,56 +1,62 @@
 import { ExternalLink } from "lucide-react";
-
+import lms from "../../assets/images/lms.jpg"
+import ecommerce from "../../assets/images/ecommerce.jpg"
+import bussiness from "../../assets/images/business.jpg"
+import healthcare from "../../assets/images/healthcare.jpg"
+import portfolio from "../../assets/images/portfolio.jpg"
+import mobileapp from "../../assets/images/mobile-app.jpg"
 const ProjectGrid = () => {
 
   const projects = [
-    {
-      title: "Learning Management System",
-      category: "Education",
-      description:
-        "A complete online learning platform for students, teachers and institutions.",
-      technologies: ["React", "TypeScript", "Node.js"],
-    },
-
-    {
-      title: "E-Commerce Platform",
-      category: "Shopping",
-      description:
-        "A modern online shopping solution with product management and secure transactions.",
-      technologies: ["React", "MongoDB", "Express"],
-    },
-
-    {
-      title: "Business Management System",
-      category: "Enterprise",
-      description:
-        "A business solution to manage employees, operations and reports.",
-      technologies: ["React", "API", "Database"],
-    },
-
-    {
-      title: "Healthcare Application",
-      category: "Healthcare",
-      description:
-        "Digital healthcare platform for managing appointments and patient information.",
-      technologies: ["React Native", "Node.js"],
-    },
-
-    {
-      title: "Portfolio Website",
-      category: "Web Design",
-      description:
-        "Modern responsive website designed for professional branding.",
-      technologies: ["React", "Tailwind CSS"],
-    },
-
-    {
-      title: "Mobile Application",
-      category: "Mobile",
-      description:
-        "Cross-platform mobile application with smooth user experience.",
-      technologies: ["React Native", "Firebase"],
-    },
-  ];
+  {
+    title: "Learning Management System",
+    category: "Education",
+    description:
+      "A complete online learning platform for students, teachers and institutions.",
+    technologies: ["React", "TypeScript", "Node.js"],
+    image: lms,
+  },
+  {
+    title: "E-Commerce Platform",
+    category: "Shopping",
+    description:
+      "A modern online shopping solution with product management and secure transactions.",
+    technologies: ["React", "MongoDB", "Express"],
+    image: ecommerce,
+  },
+  {
+    title: "Business Management System",
+    category: "Enterprise",
+    description:
+      "A business solution to manage employees, operations and reports.",
+    technologies: ["React", "API", "Database"],
+    image: bussiness,
+  },
+  {
+    title: "Healthcare Application",
+    category: "Healthcare",
+    description:
+      "Digital healthcare platform for managing appointments and patient information.",
+    technologies: ["React Native", "Node.js"],
+    image: healthcare,
+  },
+  {
+    title: "Portfolio Website",
+    category: "Web Design",
+    description:
+      "Modern responsive website designed for professional branding.",
+    technologies: ["React", "Tailwind CSS"],
+    image: portfolio,
+  },
+  {
+    title: "Mobile Application",
+    category: "Mobile",
+    description:
+      "Cross-platform mobile application with smooth user experience.",
+    technologies: ["React Native", "Firebase"],
+    image: mobileapp,
+  },
+];
 
 
   return (
@@ -87,11 +93,13 @@ const ProjectGrid = () => {
               <div key={project.title} className=" overflow-hidden rounded-3xl border bg-white transition hover:-translate-y-2 hover:shadow-xl  " >
 
 
-                <div className=" flex h-48 items-center justify-center bg-linear-to-br from-blue-600 to-purple-600 text-5xl font-bold text-white ">
-
-                  {project.title.charAt(0)}
-
-                </div>
+                <div className="h-48 overflow-hidden">
+                 <img
+                     src={project.image}
+                     alt={project.title}
+                     className="h-full w-full object-cover transition duration-300 hover:scale-105"
+                 />
+             </div>
 
 
 
