@@ -3,7 +3,7 @@ import { Home, ArrowLeft, Mail, SearchX } from "lucide-react";
 
 const NotFound = () => {
   return (
-    <section className="flex min-h-screen items-center justify-center bg-linear-to-br from-blue-50 via-white to-purple-50 px-6">
+    <section className="flex min-h-screen items-center justify-center bg-linear-to-br from-blue-50 via-white to-purple-50 p-6">
       <div className="max-w-2xl text-center">
        
         <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-blue-100 text-blue-600">
